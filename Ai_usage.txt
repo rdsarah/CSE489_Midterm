@@ -1,0 +1,14 @@
+AI Tool Usage Declaration
+===========================
+Project: CSE 489 Mobile Application Lab Exam v5 - Smart Geo-Tagged Landmarks
+Student ID / API Key: 23301403
+
+AI Assistance Utilized:
+- Guidance on Jetpack Compose Material 3 navigation and layout structure.
+- MapTiler raster tiles integration with OsmDroid 6.1.20 using XYTileSource, BuildConfig API key injection from local.properties, and visible copyright attribution.
+- Configuration of Retrofit client, OkHttp Interceptors for API key appending, and BODY level network logging.
+- Guidance on Room database setup with Kotlin Coroutines Flow and KSP configuration.
+- Best practices for WorkManager background polling and network constraint scheduling.
+- FusedLocationProviderClient and LocationManager integration for GPS coordinate retrieval.
+
+All code generated was reviewed, integrated, tested, and verified to meet requirements.
